@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">GramaVasathi</string>
+    <string name="welcome_subtitle">Experience Rural Life</string>
+    <string name="view_farms">View Farm Stays</string>
+    <string name="host_training">Host Training</string>
+
+    <string name="farm_name">Farm Name</string>
+    <string name="farm_description">Welcome to our farm experience</string>
+
+    <string name="enter_name">Enter your name</string>
+    <string name="enter_date">Select visit date</string>
+
+    <string name="book_now">Book Now</string>
+
+    <!-- Booking Activity -->
+    <string name="name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="visit_date">Visit Date</string>
+
+    <!-- Farm List Activity -->
+    <string name="available_farms">Available Farm Stays</string>
+    <string name="view_details">View Details</string>
+    <string name="farm1">Halli Mane Farm</string>
+    <string name="farm2">Green Valley Stay</string>
+    <string name="farm_image1">Image of Halli Mane Farm</string>
+    <string name="farm_image2">Image of Green Valley Stay</string>
+
+    <!-- Host Training Activity -->
+    <string name="host_training1">Host Training</string>
+    <string name="training_image">Training Image</string>
+    <string name="tips_for_hosts">Tips for Hosts</string>
+    <string name="maintain_cleanliness_n_provide_local_food_n_be_friendly_with_guests_n_ensure_safety_n_provide_basic_facilities">
+        • Maintain cleanliness\n
+        • Provide local food\n
+        • Be friendly with guests\n
+        • Ensure safety\n
+        • Provide basic facilities
+    </string>
+    <string name="start_training1">Start Training</string>
+    <string name="select_visit_date">Select visit date</string>
+    <string name="book_now1">BOOK NOW</string>
+    <string name="select_visit_date1">Select visit date</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="enjoy_village_lifestyle_with_traditional_farming_activities_fresh_food_and_peaceful_environment">Enjoy village lifestyle with traditional farming activities, fresh food, and peaceful environment.</string>
+    <string name="village_farm_experience">Village Farm Experience</string>
+    <string name="view_bookings">VIEW BOOKINGS</string>
+    <string name="enter_name1">Enter Name</string>
+    <string name="enter_date1">Enter Date</string>
+    <string name="update">Update</string>
+
+    <!-- Farm Experiences -->
+    <string name="farm_experiences">Farm Experiences</string>
+
+
+    <!-- Host Readiness Checklist -->
+    <string name="guest_readiness_checklist">Guest Readiness Checklist</string>
+    <string name="check_clean_sheets">Clean sheets and bedding provided?</string>
+    <string name="check_safe_water">Safe and filtered drinking water available?</string>
+    <string name="check_western_toilet">Western-style toilet available for guests?</string>
+    <string name="check_local_food">Authentic local food options available?</string>
+    <string name="calculate_score">Calculate Readiness Score</string>
+    <string name="host_score">Your Host Readiness Score: %d%%</string>
+    <string name="score_excellent">Excellent! You are ready to host.</string>
+    <string name="score_good">Good start! Improve a few areas to be perfect.</string>
+    <string name="score_low">Please work on the basics to ensure guest comfort.</string>
+
+    <!-- Cultural Guide -->
+    <string name="cultural_guide">Cultural Guide</string>
+    <string name="how_to_greet">How to Greet Locals</string>
+    <string name="greet_desc">Use \"Namaskara\" with a smile. It is the most common way to greet people in rural areas.</string>
+    <string name="what_to_wear">What to Wear</string>
+    <string name="wear_desc">Wear comfortable, modest clothing. Avoid flashy outfits to respect local traditions.</string>
+
+    <!-- UI Enhancements -->
+    <string name="ask_grama_ai">Ask Grama AI 🤖</string>
+    <string name="grama_ai_assistant">Grama AI Assistant</string>
+    <string name="ask_me_anything">Ask me anything...</string>
+    <string name="view_on_map">View on Map</string>
+    <string name="price_all">All</string>
+    <string name="price_low">Under ₹1000</string>
+    <string name="price_mid">₹1000 - ₹1500</string>
+    <string name="price_high">Above ₹1500</string>
+    <string name="select_stay_date">Select Date for Stay</string>
+</resources>

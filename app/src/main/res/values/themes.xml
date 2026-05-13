@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Application Theme -->
+    <style name="Theme.GramaVasathi" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Primary Brand Color -->
+        <item name="colorPrimary">#4CAF50</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Secondary Color -->
+        <item name="colorSecondary">#388E3C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">#FFFFFF</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">#388E3C</item>
+
+        <!-- Optional: Disable Dark Mode Force -->
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+
+    </style>
+
+</resources>
